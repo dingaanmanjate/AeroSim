@@ -1,0 +1,16 @@
+Just making the sure the cmake works locally, and making the main, initial inputs. 
+current code requires user to input their name. and greets them.
+
+to build and test teh programme, install cmake, and the c++ compilers, using:
+"<install based on your os> build-essential"
+
+install vs code, along with the c/c++ extension pack and the cmake-tools extensions. 
+
+reload the window to see the activated cmake extensions and the c++ toolbar icon.
+
+click on the CMake on the toolbar 
+
+next to build, click the ![alt text](image.png) icon that apears when you hover on build.
+should build successfully, then click play on the bottom
+
+have fun
